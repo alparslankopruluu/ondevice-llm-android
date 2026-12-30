@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">On-device LLM</string>
+    <string name="skeleton_body">Multi-module skeleton with a streaming LlmEngine, a deterministic fake engine, and an on-device vs cloud routing policy.</string>
+    <string name="skeleton_next">Compose chat UI, LiteRT-LM, model download, cloud fallback, and benchmarks land in later PRs.</string>
+</resources>
